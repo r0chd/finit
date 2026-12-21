@@ -57,3 +57,5 @@ GTAGS
 # and the corpus it grows is a local artefact, not something to ship
 /fuzz-msg-parse
 /.fuzz-corpus/
+
+.direnv/
